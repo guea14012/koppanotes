@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; padding: 0; overflow: hidden; font-family: 'Inter', system-ui, sans-serif; }
+::-webkit-scrollbar { width: 5px; } ::-webkit-scrollbar-track { background: transparent; } ::-webkit-scrollbar-thumb { background: #1e1e38; border-radius: 3px; }
+::selection { background: rgba(255,102,170,.25); }
+
+/* TipTap notes editor */
+.notes-editor .ProseMirror { outline: none; min-height: 400px; color: #e0e4ff; font-size: 14px; line-height: 1.8; caret-color: #ff66aa; }
+.notes-editor .ProseMirror h1 { font-size: 1.8em; font-weight: 700; color: #ff66aa; margin: 1em 0 0.5em; }
+.notes-editor .ProseMirror h2 { font-size: 1.4em; font-weight: 600; color: #ff99cc; margin: 0.9em 0 0.4em; }
+.notes-editor .ProseMirror h3 { font-size: 1.15em; font-weight: 600; color: #ffbbdd; margin: 0.8em 0 0.3em; }
+.notes-editor .ProseMirror p { margin: 0 0 0.5em; }
+.notes-editor .ProseMirror code { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; background: rgba(255,102,170,.1); color: #ff99cc; padding: 0.1em 0.35em; border-radius: 4px; border: 1px solid rgba(255,102,170,.2); }
+.notes-editor .ProseMirror blockquote { border-left: 3px solid #ff66aa; padding: 0.5em 1em; margin: 0.8em 0; color: #8080a0; font-style: italic; background: rgba(255,102,170,.04); border-radius: 0 6px 6px 0; }
+.notes-editor .ProseMirror ul { padding-left: 1.4em; }
+.notes-editor .ProseMirror ul li { margin: 0.25em 0; }
+.notes-editor .ProseMirror ul li::marker { color: #ff66aa; }
+.notes-editor .ProseMirror ol { padding-left: 1.6em; }
+.notes-editor .ProseMirror ol li::marker { color: #ff66aa; }
+.notes-editor .ProseMirror ul[data-type="taskList"] { padding-left: 0.2em; }
+.notes-editor .ProseMirror ul[data-type="taskList"] li { display: flex; align-items: flex-start; gap: 0.5em; list-style: none; }
+.notes-editor .ProseMirror ul[data-type="taskList"] li input { margin-top: 0.3em; accent-color: #ff66aa; }
+.notes-editor .ProseMirror mark { background: rgba(255,102,170,.25); color: #fff; border-radius: 2px; padding: 0 2px; }
+.notes-editor .ProseMirror p.is-editor-empty:first-child::before { content: attr(data-placeholder); color: #3a4070; float: left; height: 0; pointer-events: none; }
